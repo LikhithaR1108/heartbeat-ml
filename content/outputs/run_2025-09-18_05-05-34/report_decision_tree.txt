@@ -1,0 +1,22 @@
+Decision Tree — Classification Report
+========================================
+
+              precision    recall  f1-score   support
+
+           0       0.84      0.75      0.79        28
+           1       0.81      0.88      0.84        33
+
+    accuracy                           0.82        61
+   macro avg       0.82      0.81      0.82        61
+weighted avg       0.82      0.82      0.82        61
+
+Confusion Matrix:
+[[21  7]
+ [ 4 29]]
+
+Metrics:
+- Accuracy: 0.8197
+- Precision: 0.8056
+- Recall: 0.8788
+- F1-score: 0.8406
+- ROC-AUC: 0.8409

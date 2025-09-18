@@ -1,0 +1,22 @@
+Random Forest — Classification Report
+========================================
+
+              precision    recall  f1-score   support
+
+           0       0.86      0.64      0.73        28
+           1       0.75      0.91      0.82        33
+
+    accuracy                           0.79        61
+   macro avg       0.80      0.78      0.78        61
+weighted avg       0.80      0.79      0.78        61
+
+Confusion Matrix:
+[[18 10]
+ [ 3 30]]
+
+Metrics:
+- Accuracy: 0.7869
+- Precision: 0.7500
+- Recall: 0.9091
+- F1-score: 0.8219
+- ROC-AUC: 0.9113
